@@ -1,0 +1,7 @@
+/tmp/*
+!/tmp/.levelsets-ignore
+*.gif
+__pycache__/
+.DS_Store
+/marshes-drafts/
+/sets/*.paks
